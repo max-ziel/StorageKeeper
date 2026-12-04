@@ -29,7 +29,7 @@ services:
         max-file: "5"
 
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     environment:
       # Superuser for administration only; app and Keycloak get their own logins (postgres/init-databases.sh).
